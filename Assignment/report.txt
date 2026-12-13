@@ -1,0 +1,11 @@
+Plotted to 'D:\kicad\Assignment\Gerber\Assignment-F_Cu.gbr'.
+Plotted to 'D:\kicad\Assignment\Gerber\Assignment-B_Cu.gbr'.
+Plotted to 'D:\kicad\Assignment\Gerber\Assignment-F_Paste.gbr'.
+Plotted to 'D:\kicad\Assignment\Gerber\Assignment-B_Paste.gbr'.
+Plotted to 'D:\kicad\Assignment\Gerber\Assignment-F_Silkscreen.gbr'.
+Plotted to 'D:\kicad\Assignment\Gerber\Assignment-B_Silkscreen.gbr'.
+Plotted to 'D:\kicad\Assignment\Gerber\Assignment-F_Mask.gbr'.
+Plotted to 'D:\kicad\Assignment\Gerber\Assignment-B_Mask.gbr'.
+Plotted to 'D:\kicad\Assignment\Gerber\Assignment-Edge_Cuts.gbr'.
+Created Gerber job file 'D:\kicad\Assignment\Gerber\Assignment-job.gbrjob'.
+Info: Done.
